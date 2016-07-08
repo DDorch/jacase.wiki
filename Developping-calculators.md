@@ -16,6 +16,8 @@ Open a terminal in the source directory of the repository and type:
 
 `npm install`
 
-## Start the service
+If `npm ERR! Please try running this command again as root/Administrator.` error occures, type `sudo npm install`. If node is installed from nvm, use the complete path to npm because it will not be in the administrator's path.
+
+## Start the transpilation and http service service
 
 In the source directory, type: `npm start`
