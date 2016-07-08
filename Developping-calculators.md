@@ -21,3 +21,5 @@ If `npm ERR! Please try running this command again as root/Administrator.` error
 ## Start the transpilation and http service service
 
 In the source directory, type: `npm start`
+
+In case of error `Error: angular2-quickstart@1.0.0 start: `concurrent "npm run tsc:w" "npm run lite"` refer to this ressource: http://stackoverflow.com/questions/34335340/angular2-quickstart-npm-start-is-not-working-correctly#34367208
